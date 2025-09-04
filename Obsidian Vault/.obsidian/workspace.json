@@ -1,0 +1,186 @@
+{
+  "main": {
+    "id": "dfc390d2f5933989",
+    "type": "split",
+    "children": [
+      {
+        "id": "9b21e94f663fdf62",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3d1e7cdcca7706fd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Arch Linux/Untitled.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Untitled"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "e2f61bd58a9c2ed5",
+    "type": "split",
+    "children": [
+      {
+        "id": "d483636cf0068104",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0e7a64fa83de0902",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "915b57465f6b6f3a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "44b23391bc439016",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "6fd2ec3c1c4a0284",
+    "type": "split",
+    "children": [
+      {
+        "id": "1b8585a8237841f8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0b2cb6a186cb112c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Custom List.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Custom List"
+            }
+          },
+          {
+            "id": "a0ee447be1834ec7",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Custom List.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Custom List"
+            }
+          },
+          {
+            "id": "a6b2780f3fa817c9",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "f2a853eab194d3bf",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "create a link.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "โครงเรื่องของ create a link"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "canvas:Create new canvas": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "0e7a64fa83de0902",
+  "lastOpenFiles": [
+    "Arch Linux/Rice.md",
+    "Arch Linux/Custom List.md",
+    "Arch Linux/Command.md",
+    "Arch Linux/Untitled.md",
+    "แนวข้อสอบ วิถีโลก.md",
+    "Arch Linux",
+    "List",
+    "Untitled.md",
+    "www.google.com.md",
+    "google.com.md",
+    "Welcome.md"
+  ]
+}

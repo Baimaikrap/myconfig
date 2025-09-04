@@ -1,0 +1,5 @@
+- [ ] Waybar
+- [ ] Control Panal
+- [ ] Nvim
+- [ ] Colors
+- [x] Hyprland
